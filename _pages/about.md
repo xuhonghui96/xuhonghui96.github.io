@@ -41,7 +41,7 @@ My research interest includes image processing, tensor learning, and fast algori
 ## 2027
 - Calibrate Before Correcting: Test-Time Adaptation for Spatial–Spectral Fusion.<br>
 Jieyuan Pei, <b>Honghui Xu\*</b>, Haokai Ding, Xin Yan, Wei Li, Jianwei Zheng.<br>
-*AAAI Conference on Artificial Intelligence* (<b>AAAI</b>), 2027. [[Code](https://github.com/GuobaPei/Calibrate-Before-Correcting)]
+*AAAI Conference on Artificial Intelligence* (<b>AAAI</b>), 2027. [[Supplementary](https://github.com/GuobaPei/Calibrate-Before-Correcting/blob/main/supplementary.pdf)][[Code](https://github.com/GuobaPei/Calibrate-Before-Correcting)]
 
 ## 2026
 - GKConv-Guided CP Decomposition for Hyperspectral and Multispectral Image Fusion.<br>
